@@ -1,0 +1,11 @@
+{
+  "name": "deviceview",
+  "version": "0.1.0",
+  "description": "Remote view, control and unattended access for Linux (including Wayland), Windows, macOS and Android devices: check fit, install the agent, enroll devices and write runbooks.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "deviceview": {
+      "httpUrl": "https://api.deviceview.ai/mcp"
+    }
+  }
+}

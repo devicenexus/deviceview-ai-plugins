@@ -1,0 +1,27 @@
+{
+  "name": "deviceview",
+  "displayName": "DeviceView",
+  "version": "0.1.0",
+  "description": "Remote view, control and unattended access for Linux (including Wayland), Windows, macOS and Android devices: check fit, install the agent, enroll devices and write runbooks.",
+  "author": {
+    "name": "DeviceNexus, Inc.",
+    "email": "support@deviceview.ai",
+    "url": "https://deviceview.ai"
+  },
+  "homepage": "https://deviceview.ai",
+  "keywords": [
+    "remote-control",
+    "remote-desktop",
+    "unattended-access",
+    "wayland",
+    "linux",
+    "windows",
+    "macos",
+    "android",
+    "remote-support"
+  ],
+  "icon": "./assets/logo.png",
+  "privacyPolicyUrl": "https://devicenexus.ai/privacy-policy",
+  "termsOfServiceUrl": "https://deviceview.ai/terms-of-service",
+  "supportUrl": "https://deviceview.ai/contact"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "deviceview-plugins",
+  "owner": {
+    "name": "DeviceNexus, Inc.",
+    "email": "support@deviceview.ai",
+    "url": "https://deviceview.ai"
+  },
+  "description": "Remote view, control and unattended access for Linux (including Wayland), Windows, macOS and Android devices: check fit, install the agent, enroll devices and write runbooks.",
+  "plugins": [
+    {
+      "name": "deviceview",
+      "source": "./",
+      "description": "Remote view, control and unattended access for Linux (including Wayland), Windows, macOS and Android devices: check fit, install the agent, enroll devices and write runbooks.",
+      "category": "productivity"
+    }
+  ]
+}

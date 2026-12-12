@@ -1,0 +1,7 @@
+[
+  {
+    "name": "deviceview-events",
+    "command": "python3 \"${CLAUDE_PLUGIN_ROOT}\"/scripts/events_watch.py --plugin-root \"${CLAUDE_PLUGIN_ROOT}\" --data \"${CLAUDE_PLUGIN_DATA}\" --project \"${CLAUDE_PROJECT_DIR}\" monitor",
+    "description": "DeviceView events from this project's watch list"
+  }
+]
