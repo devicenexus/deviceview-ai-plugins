@@ -52,5 +52,7 @@
       }
     }
   },
-  "homepage": "https://deviceview.ai"
+  "homepage": "https://deviceview.ai",
+  "repository": "https://github.com/devicenexus/deviceview-ai-plugins",
+  "license": "MIT"
 }
